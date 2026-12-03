@@ -113,3 +113,10 @@ body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}.site
 .commission-panel{margin:15px 0;color:var(--muted);font-size:.85rem}
 @media(max-width:900px){.huellas-info-grid,.huellas-catalog{grid-template-columns:repeat(2,minmax(0,1fr))}.huella-detail{grid-template-columns:1fr}}
 @media(max-width:700px){.huellas-info-grid,.huellas-catalog{grid-template-columns:1fr;gap:18px}.huella-card{max-width:480px}.huella-card>div,.huella-panel{padding:18px}.huella-detail{gap:18px}.huella-panel h2{font-size:1.35rem}.huella-actions .button{width:100%}.huella-timeline li{font-size:.82rem}.commission-lines{font-size:.75rem}.huella-main-image{max-height:360px}}
+
+/* Sello de Huellas en fichas y tarjetas de artista y obra. */
+.huella-seal{display:inline-flex;align-items:center;align-self:flex-start;max-width:100%;gap:7px;margin:2px 0 12px;text-align:left;white-space:normal;line-height:1.35}
+.huella-seal-icon{display:inline-grid;place-items:center;width:20px;height:20px;flex:none;background:#b277c7;color:#21102d;clip-path:polygon(50% 0,63% 9%,80% 7%,86% 24%,100% 37%,94% 52%,96% 69%,80% 78%,70% 95%,50% 90%,30% 95%,20% 78%,4% 69%,6% 52%,0 37%,14% 24%,20% 7%,37% 9%);font-size:13px;font-weight:800}
+.artist-tile .huella-seal,.work-card .huella-seal{font-size:.68rem;padding:5px 8px;margin-bottom:10px}
+.artist-profile .huella-seal,.detail-copy .huella-seal{margin:0 0 18px}
+@media(max-width:700px){.artist-tile .huella-seal,.work-card .huella-seal{font-size:.62rem;gap:5px;padding:5px 6px}.artist-tile .huella-seal-icon,.work-card .huella-seal-icon{width:17px;height:17px;font-size:11px}}
