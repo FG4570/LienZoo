@@ -75,3 +75,12 @@ body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}.site
 .profile-photo-controls input[type=file]{max-width:100%;width:100%;font-size:.85rem}
 .profile-photo-controls .small-note{margin:8px 0 0}
 @media(max-width:700px){.profile-photo-row{gap:12px;align-items:flex-start}.profile-photo-preview{width:84px;height:84px}.profile-photo-controls{flex:1 1 200px}}
+
+/* Panel de gestión de publicaciones */
+.publication-toolbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 22px}
+.publication-heading{margin-top:36px}
+.managed-publication{display:flex;flex-direction:column;min-width:0;gap:12px}
+.managed-publication>.work-card,.managed-publication>.product-card{flex:1 1 auto;min-width:0;width:100%}
+.publication-remove{align-self:stretch;min-height:44px;background:#6a284044;border-color:#df93aa88;color:#ffd5e0;font-size:.8rem;white-space:normal;text-align:center}
+.publication-remove:hover{background:#8b365d66;border-color:#ffc5d5}
+@media(max-width:700px){.publication-toolbar{gap:10px}.publication-toolbar>.button{font-size:.8rem;min-height:44px}.publication-remove{padding:9px 8px;font-size:.75rem}.publication-heading{font-size:1.6rem}}
