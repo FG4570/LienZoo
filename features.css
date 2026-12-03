@@ -49,3 +49,17 @@ body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}.site
  .carousel-track .product-card .price{font-size:.95rem}
 }
 @media(max-width:360px){body{min-width:0}.nav-inner{width:calc(100% - 28px);gap:8px}.brand img{width:106px}.mobile-account{font-size:.7rem}.menu-toggle{padding:9px 10px}}
+
+/* CTA de servicios: mantener visible y accesible en pantallas móviles. */
+@media(max-width:700px){
+ .wall-section{height:auto;min-height:245px;grid-template-columns:minmax(0,56fr) minmax(0,44fr)}
+ .wall-copy{min-width:0;padding:24px 16px 24px 8px}
+ .wall-copy h2{overflow-wrap:normal}
+ .wall-copy p{margin-bottom:14px}
+ .wall-copy .button{display:inline-flex;min-height:44px;width:100%;max-width:230px;padding:10px 12px;font-size:.8rem;line-height:1.35;text-align:center;white-space:normal;overflow-wrap:normal}
+}
+@media(max-width:480px){
+ .wall-section{grid-template-columns:minmax(0,48fr) minmax(0,52fr)}
+ .wall-copy{padding:20px 12px 20px 6px}
+ .wall-copy .button{padding-inline:8px}
+}
