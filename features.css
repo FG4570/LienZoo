@@ -84,3 +84,32 @@ body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}.site
 .publication-remove{align-self:stretch;min-height:44px;background:#6a284044;border-color:#df93aa88;color:#ffd5e0;font-size:.8rem;white-space:normal;text-align:center}
 .publication-remove:hover{background:#8b365d66;border-color:#ffc5d5}
 @media(max-width:700px){.publication-toolbar{gap:10px}.publication-toolbar>.button{font-size:.8rem;min-height:44px}.publication-remove{padding:9px 8px;font-size:.75rem}.publication-heading{font-size:1.6rem}}
+
+/* Huellas LienZoo y modelo de financiamiento */
+.huellas-info-grid,.huellas-catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:20px 0 30px}
+.huella-card,.huella-panel{border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,#63367b35,#341a3f25);overflow:hidden;min-width:0}
+.huella-card>img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.huella-card>div,.huella-panel{padding:24px}
+.huella-card h3{margin:14px 0 8px;font-size:1.45rem}
+.huella-card p{font-size:.85rem;color:var(--muted)}
+.huella-badge{display:inline-flex;align-items:center;gap:7px;border:1px solid #d6a0dd88;background:#7c408d33;border-radius:18px;padding:7px 12px;color:#efd1f3;font-size:.75rem;font-weight:600;line-height:1.4}
+.huella-notice{color:var(--muted);border-left:2px solid var(--rose);padding:12px 18px;margin:0 0 22px;font-size:.9rem}
+.huella-detail{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:30px;align-items:start;margin-bottom:30px}
+.huella-main-image{width:100%;max-height:600px;object-fit:contain;border-radius:24px;background:#110d16}
+.huella-panel h2{font-size:1.6rem;margin-top:18px}
+.commission-lines{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;margin:14px 0;font-size:.8rem;color:var(--muted)}
+.commission-lines dd{margin:0;text-align:right;color:var(--ink);font-weight:600}
+.huella-timeline{list-style:none;padding:0;margin:22px 0;display:grid;gap:12px}
+.huella-timeline li{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:.9rem}
+.huella-timeline li>span{display:grid;place-items:center;border-radius:50%;width:30px;height:30px;flex:none;border:1px solid #bc8dc54d;color:var(--muted)}
+.huella-timeline li.reached>span{background:#9258a7;color:#fff;border-color:#e6b6ef}
+.huella-timeline li.reached{color:var(--ink)}
+.demo-journey,.project-tracking{margin:24px 0}
+.huella-actions{display:grid;gap:12px;justify-items:start}
+.huella-actions input:not([type=checkbox]){max-width:100%;padding:10px;border:1px solid var(--line);border-radius:12px;background:#23152d;color:var(--ink)}
+.huella-actions label{font-size:.85rem;color:var(--muted)}
+.huella-evidence{width:100%;max-height:320px;object-fit:contain;border-radius:16px;margin:16px 0}
+.huella-project-link{margin:10px 0}
+.commission-panel{margin:15px 0;color:var(--muted);font-size:.85rem}
+@media(max-width:900px){.huellas-info-grid,.huellas-catalog{grid-template-columns:repeat(2,minmax(0,1fr))}.huella-detail{grid-template-columns:1fr}}
+@media(max-width:700px){.huellas-info-grid,.huellas-catalog{grid-template-columns:1fr;gap:18px}.huella-card{max-width:480px}.huella-card>div,.huella-panel{padding:18px}.huella-detail{gap:18px}.huella-panel h2{font-size:1.35rem}.huella-actions .button{width:100%}.huella-timeline li{font-size:.82rem}.commission-lines{font-size:.75rem}.huella-main-image{max-height:360px}}
