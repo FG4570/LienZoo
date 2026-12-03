@@ -169,3 +169,29 @@ body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}.site
 @keyframes wall-spray-trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes wall-spray-dust{from{opacity:0}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.wall-tag .tag-ink,.wall-tag .tag-mist{stroke-dashoffset:0;animation:none!important}.wall-tag .tag-specks{opacity:1;animation:none!important}}
+
+/* Footer calle: ilustración vectorial plana, enlaces HTML y logo SVG original. */
+.street-footer.site-footer{background:#211625;border:0;padding:0;margin-top:60px;overflow:hidden;isolation:isolate;position:relative}
+.footer-drip{position:absolute;top:0;left:0;width:100%;height:clamp(34px,5vw,70px);pointer-events:none;z-index:0}
+.street-footer-content{position:relative;z-index:2;text-align:center;width:min(1080px,calc(100% - 48px));padding:clamp(70px,8vw,112px) 0 36px}
+.street-footer .footer-title{font-size:clamp(1.9rem,4.25vw,3.8rem);line-height:1.12;letter-spacing:-.035em;margin:0 auto 8px;color:var(--ink)}
+.footer-tag-line{display:block;width:min(280px,55%);height:34px;margin:0 auto 18px}
+.street-footer .footer-bottom{justify-content:center;align-items:center;flex-wrap:wrap;gap:14px 22px;color:var(--ink)}
+.street-footer .footer-bottom p,.street-footer .footer-bottom>a:not(.footer-brand){font-size:.85rem;line-height:1.5;margin:0;max-width:100%;text-decoration:none}
+.street-footer .footer-bottom>a:not(.footer-brand){border-left:1px solid #c582ca88;padding-left:20px}
+.street-footer .footer-bottom>a:not(.footer-brand):hover{text-decoration:underline;color:var(--rose)}
+.street-footer .footer-brand{display:inline-flex;align-items:center;justify-content:center}
+.street-footer .footer-brand img{width:145px;height:auto;max-width:100%;object-fit:contain}
+.footer-bricks{position:absolute;top:24%;z-index:0;display:grid;gap:7px;width:clamp(60px,12vw,170px);opacity:.55;pointer-events:none}
+.footer-bricks-left{left:5%}.footer-bricks-right{right:5%;transform:scaleX(-1)}
+.footer-bricks span{width:65%;height:clamp(12px,2vw,28px);border-radius:4px;background:#55375f}
+.footer-bricks span:nth-child(1){margin-left:35%}.footer-bricks span:nth-child(2){margin-left:14%}
+.footer-sidewalk{position:relative;height:clamp(64px,6vw,96px);background:repeating-linear-gradient(118deg,transparent 0,transparent 17%,#5f4167 17.2%,#5f4167 17.6%,transparent 17.8%,transparent 25%),#916a99;border-top:4px solid #39213f;border-bottom:12px solid #674d73;box-shadow:inset 0 -4px #795984}
+.footer-paint-tools{position:absolute;bottom:5px;height:auto;width:clamp(150px,22vw,295px);z-index:1;pointer-events:none}
+.footer-tools-left{left:clamp(7px,2vw,30px)}.footer-tools-right{right:clamp(7px,2vw,30px)}
+.footer-road{display:flex;align-items:center;justify-content:center;gap:clamp(12px,4vw,60px);background:#2c2332;min-height:62px;padding:16px 22px;color:#e7d6e7;text-align:center}
+.footer-road small{font-size:.78rem;white-space:normal;flex:none;max-width:75%}
+.footer-road>span{height:6px;width:100%;max-width:400px;min-width:0;background:repeating-linear-gradient(90deg,#aa93ad 0,#aa93ad 38%,transparent 38%,transparent 65%);border-radius:3px;opacity:.75}
+@media(min-width:1100px){.street-footer-content{padding-bottom:62px}.street-footer .footer-bottom{padding-inline:clamp(16px,5vw,72px)}}
+@media(max-width:1099px){.street-footer-content{padding-bottom:clamp(85px,12vw,135px)}}
+@media(max-width:700px){.street-footer.site-footer{margin-top:40px}.street-footer-content{width:calc(100% - 36px);padding:65px 0 74px}.street-footer .footer-title{font-size:clamp(1.65rem,6vw,2.5rem)}.footer-tag-line{height:25px;margin-bottom:16px}.footer-bricks{opacity:.3;top:18%;width:65px}.footer-bricks-left{left:8px}.footer-bricks-right{right:8px}.street-footer .footer-bottom{display:flex;flex-direction:column;gap:10px}.street-footer .footer-bottom>a:not(.footer-brand){border-left:0;padding:0;font-size:.8rem}.street-footer .footer-bottom p{font-size:.8rem}.street-footer .footer-brand img{width:125px}.footer-sidewalk{height:58px;border-bottom-width:8px}.footer-paint-tools{width:min(43vw,190px);bottom:3px}.footer-road{gap:10px;min-height:54px;padding:12px}.footer-road small{font-size:.7rem}}
