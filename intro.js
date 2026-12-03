@@ -26,9 +26,30 @@
   await Promise.all([travel.finished,fade.finished]);
   if(done||!root.classList.contains('intro-active')){finish();return;}
   // El SVG de pintura original baja DESPUÉS del logo; los enlaces acompañan su llegada.
-  const drip=paint.animate([{transform:'translateY(-105%) scaleY(.86)',opacity:1},{transform:'translateY(0) scaleY(1)',opacity:1}],{duration:560,easing:'cubic-bezier(.2,.75,.25,1)',fill:'both'});
-  const nav=controls.map(el=>el.animate([{opacity:0,transform:'translateY(-12px)'},{opacity:1,transform:'translateY(0)'}],{delay:200,duration:360,easing:'ease-out',fill:'both'}));
+  const drip=paint.animate([{transform:'translateY(-105%) scaleY(.86)',opacity:1},{transform:'translateY(0) scaleY(1)',opacity:1}],{duration:850,easing:'cubic-bezier(.32,.65,.25,1)',fill:'both'});
+  const nav=controls.map(el=>el.animate([{opacity:0,transform:'translateY(-12px)'},{opacity:1,transform:'translateY(0)'}],{delay:390,duration:460,easing:'ease-out',fill:'both'}));
   animations.push(drip,...nav);
-  await Promise.all([drip.finished,...nav.map(a=>a.finished)]);finish();
+  await Promise.all([drip.finished,...nav.map(a=>a.finished)]);if(done)return;finish();playPaintDrops(paint,motion);
  }catch(error){finish();}
 })();
+
+/* Dos gotas se desprenden de los extremos reales del SVG, sin bloquear la página. */
+function playPaintDrops(paint,motion){
+ if(motion.matches||!paint?.isConnected)return;
+ const header=paint.closest('.site-header');if(!header)return;
+ const drops=[];
+ const stop=()=>{drops.forEach(drop=>drop.remove());window.removeEventListener('resize',stop);window.removeEventListener('hashchange',stop);window.removeEventListener('pagehide',stop);motion.removeEventListener?.('change',stop);};
+ const origins=[{x:420,y:140,width:8,height:12,delay:1000,distance:76},{x:1040,y:141,width:6,height:10,delay:1190,distance:59}];
+ const box=paint.getBoundingClientRect(),parent=header.getBoundingClientRect();
+ for(const origin of origins){
+  const drop=document.createElement('span');drop.className='nav-paint-drop';drop.setAttribute('aria-hidden','true');
+  drop.style.left=(box.left-parent.left+box.width*origin.x/1440)+'px';
+  drop.style.top=(box.top-parent.top+box.height*origin.y/145-2)+'px';
+  drop.style.width=origin.width+'px';drop.style.height=origin.height+'px';
+  drop.style.setProperty('--drop-delay',origin.delay+'ms');drop.style.setProperty('--drop-distance',origin.distance+'px');
+  header.appendChild(drop);drops.push(drop);
+  drop.addEventListener('animationend',()=>drop.remove(),{once:true});
+ }
+ window.addEventListener('resize',stop,{once:true});window.addEventListener('hashchange',stop,{once:true});window.addEventListener('pagehide',stop,{once:true});motion.addEventListener?.('change',stop);
+ setTimeout(stop,2400);
+}
