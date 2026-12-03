@@ -65,3 +65,13 @@ body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}.site
  .wall-copy{padding:20px 12px 20px 6px}
  .wall-copy .button{padding-inline:8px}
 }
+
+/* Foto de perfil: selector y vista previa adaptables. */
+.profile-photo-field{margin-bottom:24px}
+.profile-photo-row{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.profile-photo-preview{width:112px;height:112px;flex:none;object-fit:cover;border:1px solid var(--line);border-radius:18px;background:var(--bg)}
+.profile-photo-preview[hidden]{display:none}
+.profile-photo-controls{flex:1;min-width:0}
+.profile-photo-controls input[type=file]{max-width:100%;width:100%;font-size:.85rem}
+.profile-photo-controls .small-note{margin:8px 0 0}
+@media(max-width:700px){.profile-photo-row{gap:12px;align-items:flex-start}.profile-photo-preview{width:84px;height:84px}.profile-photo-controls{flex:1 1 200px}}
