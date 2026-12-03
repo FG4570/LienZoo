@@ -53,6 +53,7 @@ body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}.site
 /* CTA de servicios: mantener visible y accesible en pantallas móviles. */
 @media(max-width:700px){
  .wall-section{height:auto;min-height:245px;grid-template-columns:minmax(0,56fr) minmax(0,44fr)}
+ .wall-art{inset:auto;left:0;top:50%;transform:translateY(-50%);width:82%;height:100%;max-height:190px}
  .wall-copy{min-width:0;padding:24px 16px 24px 8px}
  .wall-copy h2{font-size:clamp(.86rem,2.65vw,1.05rem);line-height:1.15;margin-bottom:8px;overflow-wrap:normal}
  .wall-copy p{font-size:clamp(.7rem,2vw,.77rem);line-height:1.4;margin-bottom:9px}
