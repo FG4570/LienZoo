@@ -141,3 +141,8 @@ body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}.site
 #lienzoo-intro .intro-logo{width:min(76vw,380px);height:auto;max-width:none;aspect-ratio:145/41;object-fit:contain;transform-origin:center;will-change:transform}
 .intro-active .site-header .brand img{visibility:hidden}
 @media(prefers-reduced-motion:reduce){.intro-active #lienzoo-intro{display:none}.intro-active .site-header .brand img{visibility:visible}}
+
+/* La pintura permanece fuera de escena hasta que el logo termina de subir. */
+.intro-active .site-header .nav-paint{opacity:0;transform-origin:top center}
+.intro-active .nav-inner .nav-left,.intro-active .nav-inner .nav-right,.intro-active .nav-inner .menu-toggle,.intro-active .nav-inner .mobile-account{opacity:0}
+@media(prefers-reduced-motion:reduce){.intro-active .site-header .nav-paint,.intro-active .nav-inner .nav-left,.intro-active .nav-inner .nav-right,.intro-active .nav-inner .menu-toggle,.intro-active .nav-inner .mobile-account{opacity:1}}
