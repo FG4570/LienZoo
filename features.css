@@ -133,3 +133,11 @@ body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}.site
 .agreement-summary{display:grid;gap:6px;font-size:.85rem;overflow-wrap:anywhere}.agreement-summary dt{font-weight:600;margin-top:8px}.agreement-summary dd{margin:0;color:var(--muted);white-space:pre-wrap}
 .agreement-box .button{margin:6px 0;white-space:normal}
 @media(max-width:700px){.agreement-box{padding:12px}.agreement-box .button{width:100%}.agreement-check{font-size:.78rem}}
+
+/* Entrada: el logo original viaja desde el centro hasta la barra. */
+#lienzoo-intro{display:none;position:fixed;inset:0;z-index:1000;isolation:isolate;pointer-events:none;place-items:center}
+.intro-active #lienzoo-intro{display:grid}
+#lienzoo-intro .intro-backdrop{position:absolute;inset:0;background:var(--bg,#130d18);z-index:-1}
+#lienzoo-intro .intro-logo{width:min(76vw,380px);height:auto;max-width:none;aspect-ratio:145/41;object-fit:contain;transform-origin:center;will-change:transform}
+.intro-active .site-header .brand img{visibility:hidden}
+@media(prefers-reduced-motion:reduce){.intro-active #lienzoo-intro{display:none}.intro-active .site-header .brand img{visibility:visible}}

@@ -4,9 +4,12 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#170e1e"><meta name="description" content="LIENZOO: descubre el arte urbano de Chile, sus historias y piezas de artistas en Arteferia.">
   <title>LIENZOO · El arte vive en la calle</title>
-  <link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./features.css"><script src="./catalog.js" defer></script><script src="./features.js" defer></script><script src="./journey.js" defer></script><script src="./acuerdos.js" defer></script><script src="./huellas.js" defer></script><script src="./app.js" defer></script>
+  <link rel="preload" href="./assets/logo.svg" as="image">
+  <script>if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('intro-active');setTimeout(function(){document.documentElement.classList.remove('intro-active');},2200);}</script>
+  <link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./features.css"><script src="./catalog.js" defer></script><script src="./features.js" defer></script><script src="./journey.js" defer></script><script src="./acuerdos.js" defer></script><script src="./huellas.js" defer></script><script src="./app.js" defer></script><script src="./intro.js" defer></script>
 </head>
 <body>
+  <div id="lienzoo-intro" aria-hidden="true" hidden><div class="intro-backdrop"></div><img class="intro-logo" src="./assets/logo.svg" alt="" width="145" height="41" fetchpriority="high"></div>
   <a class="skip-link" href="#contenido">Ir al contenido</a>
   <svg class="filter-defs" aria-hidden="true"><defs><filter id="purple-duotone" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope=".62" intercept=".15"/><feFuncG type="linear" slope=".30" intercept=".045"/><feFuncB type="linear" slope=".54" intercept=".23"/></feComponentTransfer></filter></defs></svg>
   <header class="site-header">
