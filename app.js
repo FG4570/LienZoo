@@ -75,7 +75,7 @@ function render(resetScroll=true){
  if(!html){html=`<div class="container">${intro('LIENZOO','No encontramos esta página.')}<a class="button" href="#/">Volver al inicio</a></div>`;title='Página no encontrada';}
  document.querySelector('main').innerHTML=html;document.title=title+' · LIENZOO';
  document.querySelectorAll('.nav-inner nav a').forEach(a=>{if(a.getAttribute('href')==='#/'+parts[0])a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
- if(resetScroll)window.scrollTo({top:0,behavior:'instant'});setupCarousels();setupMarket();setupActions();setupFeatureActions();setupJourneyActions();setupPublicationActions();setupHuellasActions();setupWallTag();
+ if(resetScroll)window.scrollTo({top:0,behavior:'instant'});setupCarousels();setupMarket();setupActions();setupFeatureActions();setupJourneyActions();setupPublicationActions();setupHuellasActions();setupWallTag();setupIdentityAccents();
  if(resetScroll&&document.readyState!=='loading')document.querySelector('main').focus({preventScroll:true});
 }
 window.addEventListener('hashchange',()=>render());render();
