@@ -23,11 +23,10 @@ function setupIdentityAccents(){
   add(home.querySelector('.hero-art'),'ring','corner');
   add(document.querySelector('#works-title')?.parentElement,'stroke','heading');
   add(document.querySelector('#market-title')?.parentElement,'star','heading');
+  add(document.querySelector('.huellas-home .section-heading'),'arrows','heading');
  }else{
   const route=(location.hash.slice(1)||'/').split('?')[0];
   const kind={'/obras':'stroke','/artistas':'star','/arteferia':'square','/servicios':'arrows'}[route];
   if(kind)add(document.querySelector('.page-intro'),kind,'heading');
  }
- add(document.querySelector('.street-footer-content'),'arrows','footer');
- add(document.querySelector('.street-footer-content'),'square','footer-square');
 }
