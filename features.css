@@ -158,14 +158,24 @@ body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}.site
 }
 @media(prefers-reduced-motion:reduce){.nav-paint-drop{display:none;animation:none}}
 
-/* Firma de graffiti con plumón: presión variable y revelado por trazo. */
+/* Aerosol: letras angulares, contorno y nube siguiendo cada pasada. */
 .wall-art .wall-tag{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;pointer-events:none}
-.wall-tag .marker-ink{fill:none;stroke:#fffafc;stroke-linecap:round;stroke-linejoin:round}
-.wall-tag .marker-pressure{stroke-linecap:butt;stroke-linejoin:round}
-.wall-tag .tag-reveal{fill:none;stroke:white;stroke-width:29;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
-.wall-tag.is-painted .tag-reveal{animation:wall-marker-write var(--tag-time,250ms) var(--tag-delay,0ms) cubic-bezier(.35,.08,.55,1) both}
-@keyframes wall-marker-write{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-@media(prefers-reduced-motion:reduce){.wall-tag .tag-reveal{stroke-dashoffset:0;animation:none!important}}
+.wall-tag-paint path{stroke-linecap:round;stroke-linejoin:round}
+.wall-tag .tag-reveal{fill:none;stroke:white;stroke-width:55;stroke-dasharray:1;stroke-dashoffset:1}
+.wall-tag.is-painted .tag-reveal{animation:wall-spray-write var(--tag-time) var(--tag-delay) linear both}
+.spray-shadow,.spray-halo,.spray-outline,.spray-ink{fill:none}
+.spray-shadow{stroke:#35163f;stroke-width:32;opacity:.8}
+.spray-halo{stroke:#fff0ff;stroke-width:35;opacity:.4;filter:url(#tag-mist)}
+.spray-outline{stroke:#82359c;stroke-width:29}
+.spray-ink{stroke:#fff4ff;stroke-width:21;opacity:.96}
+.spray-cloud{opacity:0;offset-rotate:0deg}
+.wall-tag.is-painted .spray-cloud{animation:wall-spray-cloud var(--tag-time) var(--tag-delay) linear both}
+.spray-finish{opacity:0}
+.wall-tag.is-painted .spray-finish{animation:wall-spray-finish .5s 2.65s both}
+@keyframes wall-spray-write{to{stroke-dashoffset:0}}
+@keyframes wall-spray-cloud{0%{opacity:0;offset-distance:0%}8%{opacity:.8}85%{opacity:.8}100%{opacity:0;offset-distance:100%}}
+@keyframes wall-spray-finish{to{opacity:.75}}
+@media(prefers-reduced-motion:reduce){.wall-tag .tag-reveal{stroke-dashoffset:0;animation:none!important}.wall-tag .spray-cloud{display:none}.wall-tag .spray-finish{opacity:.75;animation:none!important}}
 
 /* Footer calle: ilustración vectorial plana, enlaces HTML y logo SVG original. */
 .street-footer.site-footer{background:#211625;border:0;padding:0;margin-top:60px;overflow:hidden;isolation:isolate;position:relative}
