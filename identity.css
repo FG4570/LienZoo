@@ -3,7 +3,7 @@
 .identity-accent{display:block;position:absolute;width:64px;line-height:0;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .identity-accent svg{display:block;width:100%;height:auto;overflow:visible;transform-origin:center;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
 .identity-accent:hover svg{transform:rotate(12deg) scale(1.08)}
-.identity-corner{right:12px;top:12px;width:66px;filter:drop-shadow(0 2px 5px #170e1e66)}
+.identity-corner{right:12px;bottom:calc(100% + 12px);width:66px;filter:drop-shadow(0 2px 5px #170e1e66)}
 .section-heading.identity-host,.page-intro.identity-host{padding-right:110px;min-height:90px}
 .identity-heading{right:8px;top:12px;width:68px}
 .identity-stroke.identity-heading{width:88px;transform:rotate(-9deg)}
@@ -16,7 +16,8 @@
  .section-heading.identity-host,.page-intro.identity-host{padding-right:60px;min-height:64px}
  .identity-heading{right:0;top:10px;width:39px}
  .identity-stroke.identity-heading{width:49px}
- .identity-corner{width:43px;right:8px;top:8px}
+ .hero-art.identity-host{margin-top:24px}
+ .identity-corner{width:43px;right:8px;bottom:calc(100% + 12px)}
  .identity-footer{width:39px;right:0;top:10px}
  .identity-footer-square{width:29px;right:6px;top:70px}
  .street-footer-content.identity-host{padding-right:50px}
