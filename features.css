@@ -165,9 +165,9 @@ body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}.site
 .wall-tag.is-painted .tag-reveal{animation:wall-spray-write var(--tag-time) var(--tag-delay) linear both}
 .spray-shadow,.spray-halo,.spray-outline,.spray-ink{fill:none}
 .spray-shadow{display:none}
-.spray-halo{stroke:#17101d;stroke-width:13;opacity:.22;filter:url(#tag-mist)}
-.spray-outline{stroke:#17101d;stroke-width:9;filter:url(#tag-rough)}
-.spray-ink{stroke:#17101d;stroke-width:7;opacity:.95;filter:url(#tag-rough)}
+.spray-halo{stroke:#fff9ff;stroke-width:13;opacity:.22;filter:url(#tag-mist)}
+.spray-outline{stroke:#fff9ff;stroke-width:8;filter:url(#tag-rough)}
+.spray-ink{stroke:#fff9ff;stroke-width:6.5;opacity:.98;filter:url(#tag-rough)}
 .spray-cloud{opacity:0;offset-rotate:0deg}
 .wall-tag.is-painted .spray-cloud{animation:wall-spray-cloud var(--tag-time) var(--tag-delay) linear both}
 .spray-finish{opacity:0}
